@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg: #09070d;
+  --panel: #120e18;
+  --panel-2: #181221;
+  --line: #2c2238;
+  --text: #f6f1fb;
+  --muted: #a89bb8;
+  --pink: #f472b6;
+  --purple: #c084fc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(192, 132, 252, 0.16), transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, rgba(244, 114, 182, 0.12), transparent 50%),
+    var(--bg);
+  color: var(--text);
+  font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.panel {
+  background: linear-gradient(180deg, rgba(24, 18, 33, 0.96), rgba(18, 14, 24, 0.96));
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+.mono {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+.fade-in {
+  animation: fadeIn 280ms ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
